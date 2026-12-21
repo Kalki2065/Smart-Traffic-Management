@@ -1,0 +1,12 @@
+streamlit>=1.38
+streamlit-autorefresh>=1.0.1
+numpy>=1.26
+pandas>=2.2
+plotly>=5.24
+networkx>=3.2
+scikit-learn>=1.5
+opencv-python-headless>=4.10
+# Optional real-camera inference:
+# ultralytics>=8.3
+# Optional SUMO control:
+# traci>=1.22
